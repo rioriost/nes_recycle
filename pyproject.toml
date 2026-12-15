@@ -1,6 +1,6 @@
 [project]
 name = "nes_recycle"
-version = "0.0.6"
+version = "0.0.7"
 description = "CLI tool for previewing and submitting the Nespresso recycling pickup form over HTTP"
 readme = { file = "README.md", content-type = "text/markdown" }
 license = { file = "LICENSE" }
@@ -20,7 +20,7 @@ nes_recycle = "nes_recycle.main:main"
 
 [project.optional-dependencies]
 test = [
-  "pytest>=9",
+  "pytest>=9.0.3",
   "pytest-cov>=7",
 ]
 
